@@ -14,3 +14,6 @@ _After game_
 * Players will alternate selecting which of their opponents tiles to destroy
 * The game is over once all of one players tiles containing their ships, are destoyed
 ### Overview of a turn
+* Player selects a tile to bomb
+* Game displays if it was a hit or miss
+* If it was a hit, player goes again, otherwise turn ends
