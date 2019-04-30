@@ -1,6 +1,6 @@
 # Issues
 <br/>
-## Fixed
+## Fixed: \n
 1. When placing ships the y-axis is skewed by -2 tiles
 <br/>
 ## Unfixed:
