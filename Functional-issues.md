@@ -1,4 +1,4 @@
-* Issues
+# Issues
 <br>
 ## Fixed:
 * 1 - When placing ships the y-axis is skewed by -2 tiles
