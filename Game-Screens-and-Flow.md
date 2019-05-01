@@ -1,14 +1,14 @@
 ### Intro/splash screen
-![](https://i.ytimg.com/vi/mKpqkpIZm9M/maxresdefault.jpg)
+![](https://drive.google.com/open?id=1hCFh3_FDWCQdjgM9MY2x0uF8VSVEVguL)
 ### Main Menu
-![](https://www.mobygames.com/images/shots/l/460427-super-battleship-the-classic-naval-combat-game-snes-screenshot.png)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGnUBOfrdVY4cEK2mLafXDqeL_mJ9kQ8pkToaXz6PcboI_1zRW5Q)
+![](https://drive.google.com/open?id=13_qkNhInoJX1JFEhRzzWumKgBCHs_3qP)
 ### Options
-![](https://cdn5.vectorstock.com/i/1000x1000/54/74/options-menu-yellow-style-game-buttons-vector-3295474.jpg)
+![](https://drive.google.com/open?id=1YggJYIPYsYRkjOi-t_XgiMea5h18o8yN)
 ### In-game
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oPtwohOJnXLsgUJxPe4B0M_nX4jvfA0PgSCfwWhpqEjfH80y)
+![](https://drive.google.com/open?id=1mwuDg3ZWDV3VGz9Rp0iKVGDEq1ltD5zL)
+![](https://drive.google.com/open?id=1bJsAvvN6s0_U2xZpbnXv1rRz3Jolm4W5)
 ### High-Score
-![](https://camo.githubusercontent.com/9969084769b6fc0ca57b0ca92729951226dae15b/687474703a2f2f61726361646573686f702e636f6d2e776873697465732e6e65742f706f706579652d6b69742f667265652d656e682e706e67)
+![](https://drive.google.com/open?id=1072Uj1iC_kPEzorbB90_HCxCz_SP8zvH)
+![](https://drive.google.com/open?id=12LZkfJ85dhpnY2OxiYSx2of41CqySvEH)
 ### Closing Credits
- ![](https://i.ytimg.com/vi/6VWsq1JXVWY/maxresdefault.jpg
-)
+ ![](https://drive.google.com/open?id=1lluVOl1kFIgkV1ijG5JKIxqWnFiezVfU)
