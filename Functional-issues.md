@@ -8,5 +8,5 @@
 <h2>Unfixed:</h2>
 <ol>
   <li>Rotation buttons don't work when placing ships.</li>
-  <li></li>
+  <li>If the game is restarted the high scores are reset.</li>
 </ol>
