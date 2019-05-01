@@ -7,6 +7,6 @@
 
 <h2>Unfixed:</h2>
 <ol>
-  <li></li>
+  <li>Rotation buttons don't work when placing ships.</li>
   <li></li>
 </ol>
