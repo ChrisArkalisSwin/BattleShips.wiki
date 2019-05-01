@@ -7,6 +7,6 @@
 
 <h2>Unfixed:</h2>
 <ol>
-  <li>Difficulty cannot be changed.</li>
-  <li>High score is not added to scores.</li>
+  <li></li>
+  <li></li>
 </ol>
