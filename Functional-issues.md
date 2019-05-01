@@ -6,7 +6,7 @@
 
 <h2>Unfixed:</h2>
 <ol>
-  <li>When the AI destroys one of your ships it display the wrong message, it says an enemy ship was destroyed.</li>
+  <li>Shots count goes up even if the shot was not taken, due to that tile already have been shot at.</li>
   <li>Difficulty cannot be changed.</li>
   <li>High score is not added to scores.</li>
 </ol>
