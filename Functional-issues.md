@@ -5,7 +5,7 @@
   <li>Rotation buttons don't work when placing ships.</li>
   <li>If the game is restarted the high scores are reset.</li>
   (https://drive.google.com/open?id=11F15_QF4vyhGPyBYdDvqEPNCcZbpBcSh)
-  <li>fixed the issue that end game sound would not play, winner or loser.</li>
+  <li>fixed the issue of the end game sound would not play, winner.wav or loser.wav.</li>
 </ol>
 <br></br>
 
